@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14181a">
+  <title>NoNudge · Finish the task. Keep my edits.</title>
+  <meta name="description" content="An open-source skill for Claude Code and Codex. Check every requirement and spot lost edits even when the tests pass.">
+  <meta property="og:title" content="NoNudge · Finish the task. Keep my edits.">
+  <meta property="og:description" content="Switch between two Git baselines to see how a passing test can hide a lost edit.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/lilcipherx/nonudge/main/docs/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="./" class="brand"><img width="37" height="37" src="mark.svg" alt="">NoNudge</a>
+    <nav><button id="language" lang="ru">Русский</button><a class="repo" href="https://github.com/lilcipherx/nonudge">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <section class="info">
+      <span class="eyebrow" data-ru="Открытый код · MIT">Open source · MIT</span>
+      <h1><span data-ru="Закончи задачу.">Finish the task.</span><br><em data-ru="Сохрани правки.">Keep my edits.</em></h1>
+      <p class="lede" data-ru="NoNudge помогает Claude Code и Codex проверить все требования и заметить потерю твоих правок до сдачи работы.">NoNudge helps Claude Code and Codex check each part of your request and catch lost edits before handing work back.</p>
+      <div class="install">
+        <h2 data-ru="Установка одной командой">Install in one command</h2>
+        <div id="targets" role="group" aria-label="Installation">
+          <button data-target="both" aria-pressed="true" data-ru="Оба">Both</button>
+          <button data-target="claude" aria-pressed="false">Claude Code</button>
+          <button data-target="codex" aria-pressed="false">Codex</button>
+        </div>
+        <div class="cmd"><code id="command">npx -y skills add lilcipherx/nonudge -g -a claude-code codex -y</code><button id="copy" aria-live="polite" data-ru="Копировать">Copy</button></div>
+        <p id="hint" aria-live="polite">Run in a terminal with Node.js 22.20+ and Git. Installs globally. Use /nonudge in Claude Code or $nonudge in Codex.</p>
+      </div>
+    </section>
+    <section class="example">
+      <div class="window">
+        <div class="bar"><span class="dots" aria-hidden="true">● ● ●</span><b>cart.mjs</b><span class="green" data-ru="✓ 2 теста">✓ 2 tests</span></div>
+        <div class="request">
+          <span class="eyebrow" data-ru="Пример задачи">Example task</span>
+          <p data-ru="«Поставь цену 95. Сохрани мой заголовок Friday sale. Проверь скидку от пяти штук».">“Set the price to 95. Keep my Friday sale heading. Test the discount at five items.”</p>
+        </div>
+        <div id="compare" class="switch" role="group" aria-label="Comparison">
+          <button aria-pressed="false" data-mode="git">git diff HEAD</button>
+          <button aria-pressed="true" data-mode="task">NoNudge</button>
+        </div>
+        <div id="output" aria-live="polite">
+          <div id="rows"></div>
+          <div id="verdict"></div>
+        </div>
+        <button id="restore" aria-pressed="false">Try the corrected edit →</button>
+      </div>
+      <div class="sub"><span data-ru="Повтор реального теста">Replay of a local test</span><a href="https://github.com/lilcipherx/nonudge/blob/main/examples/demo.mjs" data-ru="Посмотреть код ↗">View source ↗</a></div>
+    </section>
+  </main>
+  <footer>
+    <span data-ru="Сравнение выполняется локально. Автоматического отката нет.">Local comparison. No automatic rollback.</span>
+    <a href="https://github.com/lilcipherx/nonudge/blob/main/skills/nonudge/SKILL.md" data-ru="Как работает навык ↗">Read the skill ↗</a>
+    <a href="https://github.com/lilcipherx/nonudge/issues" data-ru="Обратная связь ↗">Send feedback ↗</a>
+  </footer>
+  <noscript><p><a href="https://github.com/lilcipherx/nonudge#readme">Read the installation guide and demo on GitHub.</a></p></noscript>
+</body></html>

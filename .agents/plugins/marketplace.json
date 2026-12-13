@@ -1,0 +1,20 @@
+{
+  "name": "lilcipherx",
+  "interface": {
+    "displayName": "lilcipherx"
+  },
+  "plugins": [
+    {
+      "name": "nonudge",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

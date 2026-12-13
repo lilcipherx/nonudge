@@ -1,0 +1,14 @@
+{
+  "name": "lilcipherx",
+  "description": "Install NoNudge to help Claude Code finish requested changes and preserve existing work.",
+  "owner": {
+    "name": "lilcipherx"
+  },
+  "plugins": [
+    {
+      "name": "nonudge",
+      "source": "./",
+      "description": "Check every requested change and catch edits to unrelated code, including uncommitted work in the same file."
+    }
+  ]
+}

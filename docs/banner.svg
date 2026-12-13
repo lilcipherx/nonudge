@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="384" viewBox="0 0 1200 384" role="img" aria-labelledby="title desc">
+  <title id="title">NoNudge — Finish the task. Keep my edits.</title>
+  <desc id="desc">An agent skill for Claude Code and Codex. Both price tests passed, but an uncommitted heading disappeared from cart.mjs.</desc>
+  <defs>
+    <pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#455050"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="grid"><path fill="url(#fade)" d="M440 0h760v384H440z"/></mask>
+  </defs>
+  <rect width="1200" height="384" rx="22" fill="#14181a"/>
+  <rect width="1200" height="384" rx="22" fill="url(#dot)" mask="url(#grid)"/>
+  <g transform="translate(55 46) scale(.58)">
+    <rect width="96" height="96" rx="22" fill="#c1fa69"/>
+    <path d="M18 74V22h8l33 38 18-21" fill="none" stroke="#14181a" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M49 31 60 43 80 20" fill="none" stroke="#14181a" stroke-width="9"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8f5" font-weight="700">
+    <text x="126" y="87" font-size="37" letter-spacing="-1.3">NoNudge</text>
+    <g font-size="73" letter-spacing="-3"><text x="52" y="191">Finish the task.</text><text x="52" y="267" fill="#c1fa69">Keep my edits.</text></g>
+    <text x="56" y="326" font-size="24" font-weight="400" fill="#c0c7c6">An agent skill for Claude Code and Codex</text>
+  </g>
+  <g transform="translate(643 48)" font-family="Consolas, 'Liberation Mono', monospace">
+    <rect x="8" y="9" width="499" height="286" rx="17" fill="#0c0e0f"/>
+    <rect x=".7" y=".7" width="499" height="286" rx="17" fill="#202628" stroke="#465155" stroke-width="1.4"/>
+    <g fill="#adb8b8"><circle cx="29" cy="30" r="5"/><circle cx="46" cy="30" r="5"/><circle cx="63" cy="30" r="5"/></g>
+    <text x="252" y="37" font-size="20" fill="#c8d0cf" text-anchor="middle">cart.mjs</text>
+    <path d="M0 60h500 M0 180h500" stroke="#40494a"/>
+    <g font-size="22">
+      <text x="26" y="99" fill="#c1fa69">✓</text><text x="58" y="99" fill="#f6f8f5">Price changed to 95</text>
+      <text x="26" y="141" fill="#c1fa69">✓</text><text x="58" y="141" fill="#f6f8f5">2/2 total checks passed</text>
+      <text x="26" y="219" font-weight="bold" fill="#ffba8c">!  Protected heading lost</text>
+      <text x="58" y="258" fill="#d7dede">"Friday sale" → "Cart"</text>
+    </g>
+  </g>
+</svg>

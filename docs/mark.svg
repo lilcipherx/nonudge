@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="NoNudge">
+  <rect width="96" height="96" rx="22" fill="#c1fa69"/>
+  <path d="M18 74V22h8l33 38 18-21" fill="none" stroke="#14181a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M49 31 60 43 80 20" fill="none" stroke="#14181a" stroke-width="9"/>
+</svg>

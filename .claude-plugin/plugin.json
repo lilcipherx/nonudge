@@ -1,0 +1,13 @@
+{
+  "name": "nonudge",
+  "version": "0.2.0",
+  "description": "Check every requested change and catch edits to unrelated code, including uncommitted work in the same file.",
+  "author": {
+    "name": "lilcipherx",
+    "url": "https://github.com/lilcipherx"
+  },
+  "homepage": "https://github.com/lilcipherx/nonudge",
+  "repository": "https://github.com/lilcipherx/nonudge",
+  "license": "MIT",
+  "keywords": ["skills", "git", "verification", "code-review"]
+}
