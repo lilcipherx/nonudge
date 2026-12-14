@@ -1,8 +1,8 @@
-![NoNudge — Finish the task. Keep my edits. A skill for Claude Code and Codex.](docs/banner.svg)
+[![NoNudge — Finish the task. Keep my edits. A skill for Claude Code and Codex.](docs/banner.svg)](https://lilcipherx.github.io/nonudge/)
 
 **Stop typing “continue” and “don’t touch that.”** NoNudge helps your coding agent finish what you asked for, test each requirement and spot lost edits inside the very file you asked it to change.
 
-[Русский](README.ru.md) · [Try the demo](#see-the-missing-edit) · [Read the skill](skills/nonudge/SKILL.md) · [MIT](LICENSE)
+**[Interactive demo & install commands](https://lilcipherx.github.io/nonudge/)** · [Русский](README.ru.md) · [Run the example](#see-the-missing-edit) · [Read the skill](skills/nonudge/SKILL.md) · [MIT](LICENSE)
 
 ## Install in one command
 

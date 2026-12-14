@@ -1,8 +1,8 @@
-![NoNudge — навык для Claude Code и Codex](docs/banner.svg)
+[![NoNudge — навык для Claude Code и Codex](docs/banner.svg)](https://lilcipherx.github.io/nonudge/?lang=ru)
 
 **Чтобы не писать «продолжай» и «верни как было».** NoNudge помогает агенту закончить задачу, проверить каждый пункт и заметить потерю твоих правок, даже если они находятся в том же файле.
 
-[English](README.md) · [Пример](#пример) · [Как устроен навык](skills/nonudge/SKILL.md) · [Лицензия MIT](LICENSE)
+**[Демо и команда установки](https://lilcipherx.github.io/nonudge/?lang=ru)** · [English](README.md) · [Пример](#пример) · [Как устроен навык](skills/nonudge/SKILL.md) · [Лицензия MIT](LICENSE)
 
 ## Установка одной командой
 
